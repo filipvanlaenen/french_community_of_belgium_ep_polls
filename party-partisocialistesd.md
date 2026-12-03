@@ -11,6 +11,7 @@ Last result: **0.0%** (General Election of 9 June 2024)
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | N/A | [Poll Average](average.html) | 26.1% | 24.1–28.2% | 23.5–28.8% | 23.0–29.4% | 22.1–30.4% |
+| [5–26 November 2026](2026-11-26-Dedicated-iVOX.html) | Dedicated-iVOX <br> LN24–Het Laatste Nieuws and VTM | 26.1% | 24.1–28.2% | 23.5–28.8% | 23.0–29.4% | 22.1–30.4% |
 | [5–16 November 2026](2026-11-16-Dedicated.html) | Dedicated <br> LN24 | 26.1% | 24.1–28.2% | 23.5–28.8% | 23.0–29.4% | 22.1–30.4% |
 | [8–15 September 2026](2026-09-15-Ipsos.html) | Ipsos <br> Het Laatste Nieuws, Le Soir, RTL TVi and VTM | 28.2% | 26.6–29.9% | 26.2–30.4% | 25.8–30.8% | 25.0–31.7% |
 | [1–9 June 2026](2026-06-09-Ipsos.html) | Ipsos <br> Het Laatste Nieuws, Le Soir, RTL TVi and VTM | 27.8% | 26.2–29.5% | 25.7–29.9% | 25.3–30.4% | 24.5–31.2% |
@@ -75,6 +76,7 @@ Last result: **0** seats (General Election of 9 June 2024)
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | N/A | [Poll Average](average.html) | 3 | 2–3 | 2–3 | 2–3 | 2–3 |
+| [5–26 November 2026](2026-11-26-Dedicated-iVOX.html) | Dedicated-iVOX <br> LN24–Het Laatste Nieuws and VTM | 3 | 2–3 | 2–3 | 2–3 | 2–3 |
 | [5–16 November 2026](2026-11-16-Dedicated.html) | Dedicated <br> LN24 | 3 | 2–3 | 2–3 | 2–3 | 2–3 |
 | [8–15 September 2026](2026-09-15-Ipsos.html) | Ipsos <br> Het Laatste Nieuws, Le Soir, RTL TVi and VTM | 3 | 2–3 | 2–3 | 2–3 | 2–3 |
 | [1–9 June 2026](2026-06-09-Ipsos.html) | Ipsos <br> Het Laatste Nieuws, Le Soir, RTL TVi and VTM | 3 | 2–3 | 2–3 | 2–3 | 2–3 |
