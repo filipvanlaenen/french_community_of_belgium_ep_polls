@@ -147,8 +147,8 @@ Areas included: Brussels, Wallonia
 |:---------------:|:-----------:|:-----------:|:-------------:|
 | 0 | 0% | 100% | Last Result |
 | 1 | 0% | 100% |  |
-| 2 | 12% | 100% |  |
-| 3 | 82% | 88% | Median |
+| 2 | 11% | 100% |  |
+| 3 | 82% | 89% | Median |
 | 4 | 6% | 6% |  |
 | 5 | 0% | 0% | Majority |
 
@@ -195,6 +195,6 @@ Areas included: Brussels, Wallonia
 ### Calculations
 
 + **Sample size:** 729
-+ **Simulations done:** 1,048,576
-+ **Error estimate:** 1.78%
++ **Simulations done:** 2,097,152
++ **Error estimate:** 0.43%
 
